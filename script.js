@@ -1,6 +1,14 @@
 const container = document.querySelector("#container");
 const btn = document.querySelector("#btn");
 let gridValueInput=0;
+
+const color=document.querySelector("#background");
+let colorValue=color.value;
+color.addEventListener('input', (event) => {
+    colorValue = event.target.value;
+});
+
+
 const createDivs= size=>{
     for (let i = 0; i < size*size; i++) {
   const innerDiv = document.createElement("div");
@@ -11,7 +19,7 @@ const createDivs= size=>{
   container.appendChild(innerDiv);
   
   innerDiv.addEventListener("mouseenter",()=>{
-     innerDiv.classList.add("divColor");
+     innerDiv.style.backgroundColor=colorValue;
 })
 }
 }
