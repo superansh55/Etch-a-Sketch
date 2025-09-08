@@ -1,15 +1,48 @@
 const container = document.querySelector("#container");
-
-for (let i = 0; i < 256; i++) {
+const btn = document.querySelector("#btn");
+let gridValueInput=0;
+const createDivs= size=>{
+    for (let i = 0; i < size*size; i++) {
   const innerDiv = document.createElement("div");
-    innerDiv.textContent=i;
   innerDiv.classList.add("innerDiv");
+   const divWidthPercentage = 100 / size;
+ innerDiv.style.width = `${divWidthPercentage}%`;
+        innerDiv.style.paddingBottom = `${divWidthPercentage}%`;
   container.appendChild(innerDiv);
   
   innerDiv.addEventListener("mouseenter",()=>{
      innerDiv.classList.add("divColor");
 })
 }
+}
+
+createDivs(16);
+
+
+
+
+
+btn.addEventListener("click",()=>{
+   
+ const input = Number(window.prompt("Enter the no. of squares per side for the new grid: "));
+ if(input<=100){
+    gridValueInput=input;
+ }else{
+    alert("Please try again with a value lower than or equal to 100");
+ }
+
+
+   
+    while (container.hasChildNodes()) {
+  container.removeChild(container.firstChild);
+}
+
+createDivs(gridValueInput);
+
+
+});
+
+
 
 
 

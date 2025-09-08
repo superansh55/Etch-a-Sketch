@@ -10,11 +10,7 @@ body{
     flex-wrap: wrap;
 }
 
-.innerDiv{
-height: 116px;
-width: 116px;
- border:2px solid black;
-}
+
 
 .divColor{
     background-color: red;
