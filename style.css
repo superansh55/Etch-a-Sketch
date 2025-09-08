@@ -1,0 +1,24 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+#container{
+    display: flex;
+    width: 100vw;
+    
+    flex-wrap: wrap;
+}
+
+.innerDiv{
+height: 116px;
+width: 116px;
+ border:2px solid black;
+}
+
+.divColor{
+    background-color: red;
+   
+   
+}
+
