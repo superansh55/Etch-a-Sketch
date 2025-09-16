@@ -1,5 +1,6 @@
 const container = document.querySelector("#container");
 const btn = document.querySelector("#btn");
+
 let gridValueInput=0;
 
 const color=document.querySelector("#background");
@@ -16,6 +17,7 @@ const createDivs= size=>{
    const divWidthPercentage = 100 / size;
  innerDiv.style.width = `${divWidthPercentage}%`;
         innerDiv.style.paddingBottom = `${divWidthPercentage}%`;
+        innerDiv.style.backgroundColor="#C0C0C0";
   container.appendChild(innerDiv);
   
   innerDiv.addEventListener("mouseenter",()=>{
@@ -24,7 +26,7 @@ const createDivs= size=>{
 }
 }
 
-createDivs(16);
+createDivs(100);
 
 
 
@@ -49,6 +51,8 @@ createDivs(gridValueInput);
 
 
 });
+
+
 
 
 
